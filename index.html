@@ -1,0 +1,503 @@
+?variant="standard" id="58321" title="Cybersecurity Portfolio Website – index.html"}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sathya Narayanan R - IT Infrastructure, Cybersecurity and Cloud Security Portfolio">
+<title>Sathya Narayanan R | Cybersecurity Portfolio</title>
+
+<style>
+:root {
+    --bg: #08111f;
+    --card: #101e30;
+    --blue: #38bdf8;
+    --text: #e8f0fa;
+    --muted: #9aabc0;
+    --border: #23364d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    color: var(--blue);
+    text-decoration: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(8,17,31,.96);
+    border-bottom: 1px solid var(--border);
+}
+
+nav {
+    min-height: 72px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: var(--blue);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--text);
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 80px 0;
+    background:
+      radial-gradient(ellipse at 80% 30%, #123b5b 0%, transparent 45%);
+}
+
+.tag {
+    color: var(--blue);
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 64px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero h2 {
+    color: var(--muted);
+    font-size: 21px;
+    font-weight: normal;
+}
+
+.hero p {
+    max-width: 720px;
+    color: var(--muted);
+    margin: 25px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 23px;
+    border-radius: 6px;
+    background: var(--blue);
+    color: #06111d;
+    font-weight: bold;
+    margin: 8px 10px 0 0;
+}
+
+.btn.secondary {
+    background: transparent;
+    color: var(--blue);
+    border: 1px solid var(--blue);
+}
+
+section {
+    padding: 75px 0;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-title span {
+    color: var(--blue);
+}
+
+.section-subtitle {
+    color: var(--muted);
+    margin-bottom: 35px;
+}
+
+.about-text {
+    max-width: 850px;
+    color: var(--muted);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 25px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--blue);
+}
+
+.card h3 {
+    color: var(--blue);
+    margin-bottom: 12px;
+}
+
+.card p, .card li {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.card ul {
+    padding-left: 20px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill {
+    padding: 9px 15px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    color: var(--blue);
+    background: var(--card);
+    font-size: 14px;
+}
+
+.timeline {
+    border-left: 2px solid var(--blue);
+    padding-left: 25px;
+    max-width: 800px;
+}
+
+.timeline-item {
+    margin-bottom: 30px;
+}
+
+.timeline-item h3 {
+    color: var(--blue);
+}
+
+.timeline-item p {
+    color: var(--muted);
+}
+
+.status {
+    display: inline-block;
+    font-size: 11px;
+    color: #fbbf24;
+    border: 1px solid #80651e;
+    padding: 3px 9px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.contact-box {
+    background: var(--card);
+    padding: 35px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+}
+
+@media(max-width: 750px) {
+    nav {
+        padding: 15px 0;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    section {
+        padding: 55px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">SN<span style="color:white">.</span></div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#learning">Learning</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+<div class="container">
+<div class="tag">IT INFRASTRUCTURE | CYBERSECURITY | CLOUD</div>
+
+<h1>Hi, I'm <span>Sathya Narayanan R</span></h1>
+
+<h2>IT Infrastructure Engineer | Cybersecurity Learner</h2>
+
+<p>
+An IT Infrastructure and System Administration professional
+expanding into Cybersecurity and Cloud Security.
+Passionate about enterprise infrastructure, network security,
+threat detection and secure cloud technologies.
+</p>
+
+<a class="btn" href="#about">Explore My Profile</a>
+<a class="btn secondary" href="https://github.com/sathya-narayananR" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<h2 class="section-title">About <span>Me</span></h2>
+<p class="section-subtitle">Professional Background</p>
+
+<p class="about-text">
+I am an IT Infrastructure and System Administration professional
+with experience in managing enterprise IT environments,
+network infrastructure, endpoint management, IT operations,
+backup solutions and security technologies.
+
+I am currently developing my knowledge in Cybersecurity,
+Information Security and Cloud Security through structured
+professional courses, technical learning and practical labs.
+
+My long-term career objective is to become a Cloud Security Architect
+with strong expertise in enterprise security architecture.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+<h2 class="section-title">Technical <span>Skills</span></h2>
+<p class="section-subtitle">Technologies and areas of interest</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>IT Infrastructure</h3>
+<ul>
+<li>Windows Administration</li>
+<li>Network Administration</li>
+<li>Server Management</li>
+<li>Virtualization</li>
+<li>Backup & Disaster Recovery</li>
+<li>Endpoint Management</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Cybersecurity</h3>
+<ul>
+<li>Network Security</li>
+<li>Information Security</li>
+<li>Security Fundamentals</li>
+<li>Vulnerability Management</li>
+<li>Incident Response</li>
+<li>SIEM & XDR Concepts</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Cloud Security</h3>
+<ul>
+<li>Microsoft Azure</li>
+<li>Cloud Infrastructure Security</li>
+<li>Identity & Access Management</li>
+<li>Zero Trust Architecture</li>
+<li>Cloud Security Monitoring</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Security Technologies</h3>
+<ul>
+<li>Firewall Security</li>
+<li>Endpoint Protection</li>
+<li>EDR & XDR</li>
+<li>Password Management</li>
+<li>Security Monitoring</li>
+<li>Access Control</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="learning">
+<div class="container">
+<h2 class="section-title">Learning <span>Journey</span></h2>
+<p class="section-subtitle">My ongoing professional development</p>
+
+<div class="grid">
+
+<div class="card">
+<span class="status">Learning Journey</span>
+<h3>Google Cybersecurity</h3>
+<p>Developing foundational knowledge in cybersecurity,
+security operations, risk management and threat detection.</p>
+</div>
+
+<div class="card">
+<span class="status">Ongoing</span>
+<h3>Microsoft Learn</h3>
+<p>Building knowledge in Microsoft cloud technologies,
+Azure administration and cloud security.</p>
+</div>
+
+<div class="card">
+<span class="status">Practical Learning</span>
+<h3>TryHackMe</h3>
+<p>Developing practical knowledge through cybersecurity
+labs and hands-on security exercises.</p>
+</div>
+
+<div class="card">
+<span class="status">Future Goal</span>
+<h3>Cloud Security Architect</h3>
+<p>Working towards expertise in cloud security,
+security architecture and enterprise protection.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+<h2 class="section-title">Projects & <span>Practical Labs</span></h2>
+<p class="section-subtitle">
+A collection of my practical implementations and technical documentation.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>Windows Security Hardening</h3>
+<p>Planned project covering Windows security configurations
+and endpoint protection.</p>
+<span class="status">Planned</span>
+</div>
+
+<div class="card">
+<h3>Network Security Monitoring</h3>
+<p>Learning network monitoring, traffic analysis
+and security event identification.</p>
+<span class="status">Planned</span>
+</div>
+
+<div class="card">
+<h3>SIEM Implementation</h3>
+<p>Planned hands-on implementation covering
+security log collection and monitoring.</p>
+<span class="status">Planned</span>
+</div>
+
+<div class="card">
+<h3>Azure Cloud Security</h3>
+<p>Future project covering cloud identity,
+access management and infrastructure security.</p>
+<span class="status">Planned</span>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<h2 class="section-title">Connect <span>With Me</span></h2>
+<p class="section-subtitle">Professional networking and collaboration</p>
+
+<div class="contact-box">
+<h3>Sathya Narayanan R</h3>
+<p style="color:var(--muted); margin:12px 0 22px">
+IT Infrastructure Engineer | Cybersecurity | Cloud Security
+</p>
+
+<a class="btn" href="https://www.linkedin.com/in/sathya-raman-12b13a11a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+<a class="btn secondary" href="https://github.com/sathya-narayananR" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+© <span id="year"></span> Sathya Narayanan R. All Rights Reserved.
+<br>
+Cybersecurity & Cloud Security Learning Portfolio
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
